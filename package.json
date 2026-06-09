@@ -1,0 +1,17 @@
+{
+  "name": "pixel-match",
+  "version": "1.0.0",
+  "description": "match images",
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "esa": "node index.js"
+  },
+  "dependencies": {
+    "date": "^2.0.6",
+    "pixelmatch": "^7.2.0"
+  }
+}
